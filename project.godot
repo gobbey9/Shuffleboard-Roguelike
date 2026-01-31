@@ -11,5 +11,13 @@ config_version=5
 [application]
 
 config/name="Shuffleboard Roguelike"
+run/main_scene="uid://d1f473o86cgdu"
 config/features=PackedStringArray("4.5", "Forward Plus")
-config/icon="res://icon.svg"
+config/icon="res://assets/icon.svg"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="viewport"
+window/stretch/aspect="expand"

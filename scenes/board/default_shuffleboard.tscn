@@ -1,0 +1,26 @@
+[gd_scene load_steps=5 format=3 uid="uid://basysqkdp27a6"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_ul1ua"]
+friction = 0.05
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mdhic"]
+size = Vector3(2, 0.2, 10)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_svpa8"]
+albedo_color = Color(0.9409998, 0.638919, 0.29207966, 1)
+metallic = 0.6
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_duhst"]
+material = SubResource("StandardMaterial3D_svpa8")
+size = Vector3(2, 0.2, 10)
+
+[node name="StaticBody3D" type="StaticBody3D"]
+physics_material_override = SubResource("PhysicsMaterial_ul1ua")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_mdhic")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_duhst")
+skeleton = NodePath("../..")
